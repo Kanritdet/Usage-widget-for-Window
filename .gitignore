@@ -1,0 +1,6 @@
+# Generated at runtime - contains no secrets, but is machine-specific and noisy in diffs
+ClaudeUsage/data/
+
+# Editor/OS cruft
+Thumbs.db
+.DS_Store
